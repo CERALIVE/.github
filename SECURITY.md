@@ -4,7 +4,7 @@
 
 Report vulnerabilities through GitHub private vulnerability reporting on the affected CERALIVE repository:
 
-https://github.com/CERALIVE/<repo>/security/advisories/new
+`https://github.com/CERALIVE/<repo>/security/advisories/new`
 
 If you are unsure which repository is affected, use cerastream:
 
